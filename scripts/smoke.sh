@@ -27,7 +27,7 @@ for pkg in "$@"; do
         tools/share/arp-scan/ieee-oui.txt tools/www/icon.svg; do
         [ -e "$dir/$f" ] || err "$arch: $f missing"
     done
-    python3 -c "import json,sys; m=json.load(open(sys.argv[1])); assert m['id']=='tools' and m['runtime']['bin']=='bin', m" \
+    python3 -c "import json,sys; m=json.load(open(sys.argv[1])); assert m['id']=='tools' and m['runtime']['bin']=='bin' and m['release']['github']=='openccu-lite/lite-addon-tools' and m['release']['asset']=='tools-{arch}-{version}.tar.gz', m" \
         "$dir/openccu-lite.json" || err "$arch: manifest"
 
     case $arch in
