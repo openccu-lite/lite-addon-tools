@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026.08.2.2] - 2026-12-01
+
+- The manifest names the release source, so the system's addon catalogue can install and update the addon; before, it listed the addon but refused the install. The tools are unchanged. (released by the follow-buildroot workflow)
+
 ## [2026.08.2.1] - 2026-11-28
 
 - Buildroot 2026.08.2 (openccu-lite v2.0.2 pins 2026.08.2); the tools in the versions Buildroot 2026.08.2 carries. (released by the follow-buildroot workflow)
